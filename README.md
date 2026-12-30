@@ -22,6 +22,21 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 python train.py
+
+## API
+Jalankan `python train.py` terlebih dahulu, lalu:
+
+```
+python -m uvicorn main:app --reload
+```
+
+Buka http://127.0.0.1:8000/docs, lalu coba POST /predict dengan isi `sample.json`.
+
+| Method | Endpoint | Fungsi |
+|---|---|---|
+| GET | /health | Cek server |
+| GET | /about | Info project |
+| POST | /predict | Prediksi status mahasiswa |
 ```
 
 ## Limitations
