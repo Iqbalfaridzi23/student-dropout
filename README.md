@@ -23,6 +23,7 @@ python -m venv .venv
 pip install -r requirements.txt
 python train.py
 
+```
 ## API
 Jalankan `python train.py` terlebih dahulu, lalu:
 
@@ -37,7 +38,6 @@ Buka http://127.0.0.1:8000/docs, lalu coba POST /predict dengan isi `sample.json
 | GET | /health | Cek server |
 | GET | /about | Info project |
 | POST | /predict | Prediksi status mahasiswa |
-```
 
 ## Limitations
 Proyek edukasi. Data berasal dari satu institusi di Portugal,
