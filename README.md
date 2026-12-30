@@ -13,8 +13,8 @@ https://archive.ics.uci.edu/dataset/697
 - Model: HistGradientBoostingClassifier
 
 ## Results (test set)
-- Accuracy: ISI_DARI_TRAIN_PY
-- Recall Dropout: ISI_DARI_TRAIN_PY
+- Accuracy: 0.73
+- Recall Dropout: 0.70
 
 ## How to Run
 ```
